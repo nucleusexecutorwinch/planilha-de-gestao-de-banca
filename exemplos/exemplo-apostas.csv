@@ -1,0 +1,25 @@
+data,evento,mercado,odd,stake,resultado,prob_estimada
+2026-11-01,Time A x Time B,Mais de 2.5 gols,1.90,20,G,55
+2026-11-01,Time C x Time D,Time C vence,2.40,20,P,45
+2026-11-02,Time E x Time F,Ambos marcam,1.85,20,P,55
+2026-11-02,Time G x Time H,Time H vence,3.10,10,P,35
+2026-11-04,Time A x Time C,Menos de 2.5 gols,2.05,20,G,50
+2026-11-05,Time B x Time D,Time B vence,1.70,30,G,62
+2026-11-06,Time E x Time G,Empate,3.30,10,P,
+2026-11-08,Time F x Time H,Mais de 2.5 gols,1.95,20,P,52
+2026-11-08,Time A x Time D,Time A vence,1.60,30,G,
+2026-11-09,Time C x Time B,Ambos marcam,1.90,20,A,
+2026-11-11,Time D x Time E,Time D vence,2.20,20,P,48
+2026-11-12,Time G x Time F,Menos de 2.5 gols,1.80,20,P,56
+2026-11-13,Time H x Time A,Time A vence,1.55,30,P,66
+2026-11-15,Time B x Time E,Mais de 2.5 gols,2.00,20,G,52
+2026-11-16,Time C x Time G,Time C vence,2.30,20,P,45
+2026-11-18,Time D x Time H,Ambos marcam,1.75,20,G,58
+2026-11-19,Time F x Time A,Time A vence,1.65,30,G,
+2026-11-20,Time E x Time B,Empate,3.20,10,P,
+2026-11-22,Time G x Time C,Time G vence,2.60,10,G,40
+2026-11-23,Time H x Time D,Mais de 2.5 gols,1.90,20,P,52
+2026-11-25,Time A x Time F,Menos de 2.5 gols,2.10,20,P,50
+2026-11-26,Time B x Time G,Time B vence,1.50,30,G,
+2026-11-28,Time C x Time H,Ambos marcam,1.80,20,P,56
+2026-11-29,Time E x Time D,Time E vence,2.45,10,
